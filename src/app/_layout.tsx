@@ -1,12 +1,12 @@
 import "../global.css";
 import { ClerkProvider } from '@clerk/clerk-expo'
 import { Slot, Stack, Tabs } from "expo-router";
-
+import { tokenCache } from '@clerk/clerk-expo/token-cache'
 
 export default function Layout() {
   return (
-   <ClerkProvider>
+    <ClerkProvider tokenCache={tokenCache}>
       <Slot />
-   </ClerkProvider>
+    </ClerkProvider>
   );
 }

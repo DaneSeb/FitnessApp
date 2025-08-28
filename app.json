@@ -4,7 +4,7 @@
     "userInterfaceStyle": "automatic",
     "orientation": "default",
     "web": {
-      "output": "static"
+      "output": "server"
     },
     "plugins": [
       [
@@ -24,6 +24,21 @@
         "projectId": "7c17b584-b093-4a3a-9da0-00dfcf419f6b"
       }
     },
-    "owner": "daneseb"
+    "owner": "daneseb",
+    "android": {
+      "package": "com.daneseb.fitnessapp"
+    },
+    "ios": {
+      "bundleIdentifier": "com.daneseb.fitnessapp",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/7c17b584-b093-4a3a-9da0-00dfcf419f6b"
+    }
   }
 }
