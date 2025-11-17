@@ -1,4 +1,5 @@
 🔄 Steps to rebuild
+
 _Note that you have to create an env file on your own with your openAI and sanity api keys respectively_
 
 1. Reinstall dependencies
