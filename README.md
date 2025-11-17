@@ -1,16 +1,29 @@
-# Expo Router and Tailwind CSS
+🔄 Steps to rebuild
 
-Use [Expo Router](https://docs.expo.dev/router/introduction/) with [Nativewind](https://www.nativewind.dev/v4/overview/) styling.
+1. Reinstall dependencies
+    Run:
 
-## 🚀 How to use
+    npm install
 
-```sh
-npx create-expo-app -e with-tailwindcss
-```
+2. Generate QR code and link for the app
+    Run:
 
-## Deploy
+    npm run start
 
-Deploy on all platforms with Expo Application Services (EAS).
+3. Open a new terminal
 
-- Deploy the website: `npx eas-cli deploy` — [Learn more](https://docs.expo.dev/eas/hosting/get-started/)
-- Deploy on iOS and Android using: `npx eas-cli build` — [Learn more](https://expo.dev/eas)
+4. Go to the sanity directory
+    Run:
+
+    cd sanity
+
+5. Reinstall dependencies
+    Run:
+
+    npm install
+
+6. Generate local database using sanity:
+
+    npm run dev
+
+7. Scan the QR code or use the link to run the app on expo go.

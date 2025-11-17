@@ -12,7 +12,10 @@
         {
           "origin": "https://n"
         }
-      ]
+      ],
+      "expo-web-browser",
+      "expo-font",
+      "expo-secure-store"
     ],
     "name": "fit-app",
     "slug": "fitness-app",
